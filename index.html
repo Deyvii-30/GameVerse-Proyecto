@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameVerse | Where Legends Begin</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= LOADER ================= -->
+
+<div id="loader">
+
+    <div class="loader-logo">
+
+        <h1>GAMEVERSE</h1>
+
+        <p>WHERE LEGENDS BEGIN</p>
+
+        <div class="loader-bar">
+            <span></span>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<header id="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-gamepad"></i>
+        GAMEVERSE
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#games">Juegos</a></li>
+            <li><a href="#categories">Categorías</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#contact">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="icons">
+
+        <i class="fa-solid fa-magnifying-glass" id="searchBtn"></i>
+        <i class="fa-solid fa-heart" id="favBtn"></i>
+        <i class="fa-solid fa-cart-shopping" id="cartBtn"></i>
+        <i class="fa-solid fa-bars" id="menuBtn"></i>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="overlay"></div>
+
+    <video autoplay muted loop playsinline>
+
+        <source
+            src="https://cdn.coverr.co/videos/coverr-gamer-room-1560182726765?download=1080p"
+            type="video/mp4">
+
+    </video>
+
+    <div class="particles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <div class="hero-content">
+
+        <h2>ENTER THE NEXT LEVEL</h2>
+
+        <h1>GAMEVERSE</h1>
+
+        <p>
+            Descubre los videojuegos más increíbles del momento.
+            Miles de jugadores ya viven la experiencia GameVerse.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#games" class="btn-primary">
+                Explorar Juegos
+            </a>
+
+            <a href="#about" class="btn-secondary">
+                Conócenos
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ESTADÍSTICAS ================= -->
+
+<section class="stats">
+
+    <div class="stat">
+        <h2 class="counter" data-target="15000">0</h2>
+        <p>Jugadores</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Videojuegos</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="99">0</h2>
+        <p>% Satisfacción</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="24">0</h2>
+        <p>Soporte 24/7</p>
+    </div>
+
+</section>
+
+<!-- ================= JUEGOS ================= -->
+
+<section class="games" id="games">
+
+<h2 data-aos="fade-up">
+🔥 Trending Games
+</h2>
+
+<div class="cards">
+
+
+<!-- ================= TARJETAS ================= -->
+
+<div class="card game-item"
+data-aos="zoom-in"
+onclick="window.location.href='game.html?game=cyberpunk'">
+
+    <div class="badge">
+        BEST SELLER
+    </div>
+
+    <img 
+    src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+    alt="Cyberpunk 2077">
+
+    <div class="content">
+
+        <h3>Cyberpunk 2077</h3>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <p>
+            Explora Night City en una aventura futurista llena de acción.
+        </p>
+
+        <div class="price-box">
+
+            <span class="old-price">
+                $59.99
+            </span>
+
+            <span class="price">
+                $39.99
+            </span>
+
+        </div>
+
+
+        <div class="buttons-card">
+
+            <button class="buy add-cart"
+            data-name="Cyberpunk 2077"
+            data-price="39.99">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Comprar
+
+            </button>
+
+
+            <a href="game.html?game=cyberpunk"
+            class="details">
+
+                Ver detalles
+
+            </a>
+
+
+            <button class="fav">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Minecraft -->
+
+<div class="card game-item"
+     data-aos="zoom-in"
+     data-aos-delay="100"
+     onclick="window.location.href='game.html?game=minecraft'">
+
+    <img 
+    src="https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg"
+    alt="Minecraft">
+
+    <div class="content">
+
+        <h3>Minecraft</h3>
+
+        <div class="stars">
+        ★★★★★
+        </div>
+        <p>
+            Construye mundos infinitos y deja volar tu imaginación.
+        </p>
+
+        <div class="price-box">
+
+        <span class="old-price">
+            $49.99
+        </span>
+
+        <span class="price">
+        $29.99
+        </span>
+
+    </div>
+
+<div class="buttons-card">
+
+    <button
+        class="buy add-cart"
+        data-name="Minecraft"
+        data-price="29.99"
+        onclick="event.stopPropagation();">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+        Comprar
+
+    </button>
+
+    <a
+        href="game.html?game=minecraft"
+        class="details"
+        onclick="event.stopPropagation();">
+
+        Ver detalles
+
+    </a>
+
+    <button
+        class="fav"
+        onclick="event.stopPropagation();">
+
+        <i class="fa-solid fa-heart"></i>
+
+    </button>
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- Cyber Horizon -->
+
+<div class="card game-item"
+data-aos="zoom-in"
+data-aos-delay="200"
+onclick="window.location.href='game.html?game=rdr2'">
+
+    <div class="badge">
+        NEW
+    </div>
+
+    <img 
+src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
+alt="Red Dead Redemption 2">
+
+    
+    <div class="content">
+
+        <h3>Red Dead Redemption 2</h3>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <p>
+            Vive una aventura épica en el viejo oeste con una historia inolvidable.
+        </p>
+
+        <div class="price-box">
+
+            <span class="old-price">
+                $59.99
+            </span>
+
+            <span class="price">
+                $39.99
+            </span>
+
+        </div>
+
+
+        <div class="buttons-card">
+
+
+            <button 
+            class="buy add-cart"
+            data-name="Red Dead Redemption 2"
+            data-price="39.99"
+            onclick="event.stopPropagation();">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Comprar
+
+            </button>
+
+
+            <a href="game.html?game=rdr2"
+            class="details"
+            onclick="event.stopPropagation();">
+
+                Ver detalles
+
+            </a>
+
+
+            <button class="fav"
+            onclick="event.stopPropagation();">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+
+<!-- God of War -->
+
+<div class="card game-item"
+data-aos="zoom-in"
+data-aos-delay="300"
+onclick="window.location.href='game.html?game=godofwar'">
+
+
+    <img 
+    src="https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/header.jpg"
+    alt="God of War Ragnarök">
+
+
+    <div class="content">
+
+
+        <h3>God of War Ragnarök</h3>
+
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+
+        <p>
+            Acompaña a Kratos y Atreus en una batalla contra los dioses nórdicos.
+        </p>
+
+
+
+        <div class="price-box">
+
+            <span class="old-price">
+                $79.99
+            </span>
+
+
+            <span class="price">
+                $59.99
+            </span>
+
+        </div>
+
+
+
+        <div class="buttons-card">
+
+
+            <button
+            class="buy add-cart"
+            data-name="God of War Ragnarök"
+            data-price="59.99"
+            onclick="event.stopPropagation();">
+
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Comprar
+
+
+            </button>
+
+
+
+            <a
+            href="game.html?game=godofwar"
+            class="details"
+            onclick="event.stopPropagation();">
+
+                Ver detalles
+
+            </a>
+
+
+
+            <button class="fav"
+            onclick="event.stopPropagation();">
+
+
+                <i class="fa-solid fa-heart"></i>
+
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+        CATEGORÍAS
+========================== -->
+
+<section class="categories" id="categories">
+
+    <h2 data-aos="fade-up">
+        🎮 Explora por Categoría
+    </h2>
+
+    <div class="category-container">
+
+        <div class="category-card" data-aos="zoom-in">
+            <i class="fa-solid fa-khanda"></i>
+            <h3>Acción</h3>
+            <p>Combates intensos, explosiones y aventuras épicas.</p>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="fa-solid fa-hat-wizard"></i>
+            <h3>RPG</h3>
+            <p>Historias profundas, personajes únicos y mundos fantásticos.</p>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="fa-solid fa-crosshairs"></i>
+            <h3>Shooter</h3>
+            <p>Precisión, estrategia y adrenalina en cada partida.</p>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="fa-solid fa-ghost"></i>
+            <h3>Horror</h3>
+            <p>Sobrevive a los escenarios más terroríficos.</p>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in" data-aos-delay="400">
+            <i class="fa-solid fa-car"></i>
+            <h3>Racing</h3>
+            <p>Velocidad extrema y competencias legendarias.</p>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in" data-aos-delay="500">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <h3>Indie</h3>
+            <p>Descubre joyas creadas por estudios independientes.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================
+        OFERTA DEL DÍA
+========================== -->
+
+<section class="offer" id="offer">
+
+    <div class="offer-content">
+
+        <div class="offer-text">
+
+            <h2>🔥 Oferta del Día</h2>
+
+            <h1>Elden Ring</h1>
+
+            <p>
+                Explora un inmenso mundo abierto lleno de magia, enemigos
+                legendarios y combates desafiantes.
+            </p>
+
+            <div class="timer">
+
+                <div>
+                    <span id="days">00</span>
+                    Días
+                </div>
+
+                <div>
+                    <span id="hours">00</span>
+                    Horas
+                </div>
+
+                <div>
+                    <span id="minutes">00</span>
+                    Min
+                </div>
+
+                <div>
+                    <span id="seconds">00</span>
+                    Seg
+                </div>
+
+            </div>
+
+            <button
+                class="buy offer-btn add-cart"
+                data-name="Elden Ring"
+                data-price="49.99">
+
+                Comprar ahora
+
+            </button>
+
+        </div>
+
+        <div class="offer-image">
+
+            <img 
+        src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+        alt="Elden Ring">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+        TOP JUEGOS
+========================== -->
+
+<section class="ranking">
+
+    <h2>🏆 Top Juegos del Mes</h2>
+
+    <div class="ranking-container">
+
+        <div class="rank-card">
+
+            <div class="position">#1</div>
+
+            <div class="rank-info">
+
+                <h3>GTA VI</h3>
+
+                <p>Ventas mundiales</p>
+
+                <div class="bar">
+                    <span style="width:95%"></span>
+                </div>
+
+            </div>
+
+            <strong>95%</strong>
+
+        </div>
+
+        <div class="rank-card">
+
+            <div class="position">#2</div>
+
+            <div class="rank-info">
+
+                <h3>Elden Ring</h3>
+
+                <p>Popularidad</p>
+
+                <div class="bar">
+                    <span style="width:87%"></span>
+                </div>
+
+            </div>
+
+            <strong>87%</strong>
+
+        </div>
+
+        <div class="rank-card">
+
+            <div class="position">#3</div>
+
+            <div class="rank-info">
+
+                <h3>Minecraft</h3>
+
+                <p>Jugadores activos</p>
+
+                <div class="bar">
+                    <span style="width:82%"></span>
+                </div>
+
+            </div>
+
+            <strong>82%</strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+        NOTICIAS
+========================== -->
+
+<section class="news">
+
+    <h2>📰 Últimas Noticias Gamer</h2>
+
+    <div class="news-grid">
+
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800"
+                alt="Noticias">
+
+            <div>
+
+                <h3>Nuevas consolas llegan al mercado</h3>
+
+                <p>
+                    La nueva generación promete gráficos increíbles,
+                    inteligencia artificial y tiempos de carga mínimos.
+                </p>
+
+                <a href="#">Leer más</a>
+
+            </div>
+
+        </article>
+
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800"
+                alt="Noticias">
+
+            <div>
+
+                <h3>Los mejores juegos del año</h3>
+
+                <p>
+                    Conoce los títulos más esperados y mejor valorados
+                    por la comunidad gamer.
+                </p>
+
+                <a href="#">Leer más</a>
+
+            </div>
+
+        </article>
+
+        <article class="news-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800"
+                alt="Noticias">
+
+            <div>
+
+                <h3>Eventos Gamer Internacionales</h3>
+
+                <p>
+                    Descubre las competiciones más importantes y
+                    las novedades del mundo de los videojuegos.
+                </p>
+
+                <a href="#">Leer más</a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    </section>
+
+    <!-- ==========================
+        SOBRE GAMEVERSE
+========================== -->
+
+<section class="about" id="about">
+
+    <h2>Sobre GameVerse</h2>
+
+    <p>
+        GameVerse es un proyecto creado por 
+        <strong>Deyvi Tumbaco</strong>,
+        enfocado en ofrecer una experiencia gamer moderna, para todo el mundo
+        y con una interfaz interactiva.
+    </p>
+
+
+
+</section>
+
+
+
+<!-- ==========================
+        BUSCADOR
+========================== -->
+
+<div class="search-box" id="searchBox">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Buscar juegos...">
+
+    <i class="fa-solid fa-xmark" id="closeSearch"></i>
+
+</div>
+
+<!-- ==========================
+        CARRITO
+========================== -->
+
+<div class="cart-panel" id="cartPanel">
+
+    <div class="cart-header">
+
+        <h2>🛒 Carrito</h2>
+
+        <i class="fa-solid fa-xmark" id="closeCart"></i>
+
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+
+        <h3 id="total">
+            Total: $0.00
+        </h3>
+
+        <button id="checkout">
+            Finalizar compra
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+        FAVORITOS
+========================== -->
+
+<div class="fav-panel" id="favPanel">
+
+    <div class="cart-header">
+
+        <h2>❤️ Favoritos</h2>
+
+        <i class="fa-solid fa-xmark" id="closeFav"></i>
+
+    </div>
+
+    <div id="favItems">
+
+        <p>No tienes juegos favoritos.</p>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+        BOTÓN SUBIR
+========================== -->
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!-- ==========================
+        CHAT
+========================== -->
+
+<div class="chat">
+
+    <button id="chatBtn">
+
+        <i class="fa-solid fa-comments"></i>
+
+    </button>
+
+    <div class="chat-box" id="chatBox">
+
+        <h3>GameVerse Assistant</h3>
+
+        <input
+            type="text"
+            placeholder="Escribe un mensaje...">
+
+        <button>
+            Enviar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+        FOOTER
+========================== -->
+
+<footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <h2>🎮 GAMEVERSE</h2>
+
+            <p>
+
+                Donde las leyendas comienzan.
+
+                Descubre los mejores videojuegos, ofertas exclusivas
+                y una comunidad gamer preparada para el siguiente nivel.
+
+            </p>
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-discord"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Explorar</h3>
+
+            <a href="#games">Juegos</a>
+
+            <a href="#categories">Categorías</a>
+
+            <a href="#offer">Ofertas</a>
+
+            <a href="#">Noticias</a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Ayuda</h3>
+
+            <a href="#">Centro de Soporte</a>
+
+            <a href="#">Preguntas Frecuentes</a>
+
+            <a href="#">Política de Privacidad</a>
+
+            <a href="#">Términos y Condiciones</a>
+
+        </div>
+
+        <div class="footer-payment">
+
+            <h3>Métodos de Pago</h3>
+
+            <div class="payments">
+
+                <i class="fa-brands fa-cc-visa"></i>
+
+                <i class="fa-brands fa-cc-mastercard"></i>
+
+                <i class="fa-brands fa-paypal"></i>
+
+                <i class="fa-brands fa-google-pay"></i>
+
+            </div>
+
+            <p>
+
+                🔒 Compra 100% segura
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+    © 2026 GameVerse. Todos los derechos reservados.
+    <br>
+    Diseñado y desarrollado por <strong>Deyvi Tumbaco Peñafiel</strong>.
+
+</div>
+
+</footer>
+
+<!-- ==========================
+        AOS
+========================== -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+
+duration:900,
+once:true
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
